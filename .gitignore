@@ -1,0 +1,4 @@
+.surge-home/
+*.log
+*.pid
+screenlog.*
